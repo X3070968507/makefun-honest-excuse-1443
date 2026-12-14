@@ -1,17 +1,28 @@
 # The Honest Excuse
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
-[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/X3070968507/makefun-honest-excuse-1443/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard)
-[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/X3070968507/makefun-honest-excuse-1443/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/X3070968507/makefun-honest-excuse-1443/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/X3070968507/makefun-honest-excuse-1443/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
-Entry for make.fun's "The Honest Excuse" bounty ($2 USDC): a small program that produces one line — the excuse you give your boss for missing a deadline, honest in a way slightly too honest to be safe, and still funny rather than a complaint.
+An entry for the make.fun bounty "The Honest Excuse": write the most
+honest possible excuse for missing a deadline, in a single line of
+at most 280 characters.
 
-> Sorry — Monday was meetings about this deadline, Tuesday was 'quick questions' about other deadlines, Wednesday and Thursday were urgent work that wasn't this, and I opened the file Friday at 4:58: I've been working on it all week, just never on it.
+Instead of inventing a dramatic emergency, this excuse tells the
+embarrassing truth. The whole week really was busy — meetings about
+the deadline, quick questions about other deadlines, urgent work
+that was not this task — yet the file itself only got opened on
+Friday at 4:58. The closing twist sums it up: working on it all
+week, just never on it. That gap between being busy and making
+progress is the joke, and it is one most people have lived.
 
 ## Run
 
-```bash
+```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-Writes the one-line entry to `/output/entry.txt` (local `entry.txt` fallback if `/output` is unavailable), validates the 1–280 character gate, and prints the entry and its character count. Deterministic, no network.
+The program is deterministic, uses no network, and writes exactly
+one UTF-8 line (249 characters) to `/output/entry.txt`, creating
+the `/output` directory if needed.
